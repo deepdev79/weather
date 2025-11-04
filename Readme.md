@@ -1,1 +1,1 @@
-Odin Weather app with Ts
+Simple Odin Weather app with Ts

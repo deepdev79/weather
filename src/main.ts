@@ -21,7 +21,7 @@ function renderWeather(today: Todaychecks, tom: TomChecks): void {
   p.textContent = `Temp: ${today.temp} F`;
   todayDiv.insertAdjacentElement("beforeend", p);
   p = document.createElement("p") as HTMLParagraphElement;
-  p.textContent = `Feels like: ${today.feelslike}`;
+  p.textContent = `Feels like: ${today.feelslike} F`;
   todayDiv.insertAdjacentElement("beforeend", p);
   p = document.createElement("p") as HTMLParagraphElement;
   p.textContent = `Humidity: ${today.humidity}`;
